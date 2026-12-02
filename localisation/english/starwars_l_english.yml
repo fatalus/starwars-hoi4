@@ -1,0 +1,68 @@
+﻿l_english:
+
+# Ideas:
+empire_rejected_idea: "Imperial rejection"
+
+#Events:
+
+# empire_event.1.t: ""
+# empire_event.1.d: ""
+# empire_event.1.a.1: ""
+# empire_event.1.a.2: ""
+# empire_event.1.a.3: ""
+# empire_event.1.a.4: ""
+
+# Phase I unusual occurances
+
+empire_event.1.t: "Unidentified Signals Detected"
+empire_event.1.d: "Reports from several observatories around the world indicate the detection of unusual radio signals originating from beyond Earth's atmosphere. Initially dismissed as equipment malfunctions or atmospheric interference, the signals have since been confirmed by independent stations across multiple continents. Their origin remains unknown, and no known astronomical phenomenon appears to explain their unusual characteristics. Scientists are urging governments to investigate further, while rumors of an unknown intelligence begin to spread."
+empire_event.1.a.1: "Probably just another scientific anomaly."
+
+empire_event.2.t: "Unidentified Object Spotted Over the Pacific"
+empire_event.2.d: "Multiple naval vessels operating in the Pacific have reported an unidentified object moving at extraordinary speeds above the ocean. According to eyewitness accounts, the object appeared to descend from the upper atmosphere before abruptly accelerating beyond the capabilities of any known aircraft. Attempts to establish contact have failed. Shortly after the encounter, all radar installations in the surrounding area experienced temporary interference. Military officials have declined to comment, although several governments have reportedly begun investigating the incident."
+empire_event.2.a.1: "Our military must investigate these reports."
+
+empire_event.3.t: "Unidentified Craft Crashes in Northern Africa"
+empire_event.3.d: "A mysterious object has reportedly crashed in a remote region of Northern Africa. Local witnesses describe a blinding flash followed by an enormous explosion. Military units arriving at the scene discovered a metallic structure unlike anything previously encountered. Initial reports suggest that the object may not have been of terrestrial origin. The area has been placed under military quarantine, and all personnel have been ordered to maintain strict secrecy. Several witnesses claim to have seen figures emerging from the wreckage. Their whereabouts remain unknown."
+empire_event.3.a.1: "This demands immediate investigation."
+
+# Phase II The Arrival
+
+empire_event.4.t: "Unknown Vessels Detected in Earth's Orbit"
+empire_event.4.d: "Governments around the world have confirmed the presence of several unidentified objects in Earth's orbit. Unlike anything previously observed, these enormous structures appear to be capable of sustained movement without any visible propulsion system. Astronomers have identified at least one vessel as being several kilometers in length. Its metallic surface and distinctive shape have led some observers to speculate that it may be an artificial structure. Military command centers across the globe have been placed on high alert. For the first time in human history, humanity may no longer be alone."
+empire_event.4.a.1: "The entire world must know about this."
+
+empire_event.5.t: "The Imperial Fleet Arrives"
+empire_event.5.d: "The unidentified vessels have finally made their intentions known. A massive fleet of spacecraft has entered Earth's orbit, with the largest vessel alone dwarfing anything humanity has ever constructed. Shortly after their arrival, every major radio frequency across the globe was interrupted by a single transmission. The message, repeated in several languages, identified the arriving force as representatives of the Galactic Empire. The transmission further declared that the Empire had jurisdiction over this region of space and demanded the immediate cooperation of all planetary governments. No explanation has been given for their arrival. However, the mention of a group of unidentified fugitives has raised concerns that the Empire may be searching for someone on Earth."
+empire_event.5.a.1: "We are witnessing something beyond human comprehension."
+
+empire_event.6.t: "The Galactic Empire Issues an Ultimatum"
+empire_event.6.d: "Representatives of the Galactic Empire have delivered a formal declaration to the governments of Earth. According to the transmission, Earth is an unregistered world located within territory claimed by the Empire. Its governments are therefore expected to recognize Imperial sovereignty and submit to the authority of Emperor Palpatine. In exchange for peaceful compliance, the Empire promises protection, access to advanced technology and integration into a greater galactic civilization. However, the declaration leaves little room for negotiation. Any government refusing to recognize Imperial authority will be considered hostile to the Empire. The message concludes with a demand for the immediate surrender of all military installations and the establishment of a provisional planetary administration."
+empire_event.6.a.1: "Humanity will not surrender its sovereignty so easily."
+
+# Phase III Humanity's Response
+
+empire_event.7.t: "The Emergency Summit"
+empire_event.7.d: "The arrival of the Galactic Empire has plunged the world into an unprecedented crisis. Governments are struggling to comprehend the scale of the threat, while military leaders warn that humanity stands no chance against a civilization capable of interstellar travel. An emergency summit has been proposed to coordinate a global response. Three possible courses of action have emerged: Cooperation with the Empire, an attempt to negotiate more favorable terms, or the organization of a united military resistance."
+empire_event.7.a.1: "Cooperation is our only chance of survival."
+empire_event.7.a.2: "We must negotiate before making any commitments."
+empire_event.7.a.3: "We will never bow to an alien empire."
+
+empire_event.8.t: "The Fate of Earth"
+empire_event.8.d: "The moment of decision has arrived. The Galactic Empire has made its demands clear, and its representatives are awaiting an official response. Military intelligence estimates that the Empire possesses weapons and technology far beyond anything humanity could hope to develop in decades. Nevertheless, surrendering Earth's sovereignty would mean the end of human independence as we know it. The governments of Earth must now decide how to face the greatest crisis in human history."
+empire_event.8.a.1: "The Galactic Empire shall be recognized as our sovereign."
+empire_event.8.a.2: "We must buy ourselves time."
+empire_event.8.a.3: "We shall preserve our independence at any cost."
+
+# Empire lands on Earth:
+# Pro Empire:
+empire_event.9.t: "An Offer from the Empire"
+empire_event.9.d: "Following the initial diplomatic exchanges, representatives of the Galactic Empire have presented a proposal to the governments of Earth. The Empire intends to establish a permanent administrative and military presence on the planet. In return, it offers protection, access to advanced technology and integration into a greater galactic civilization. The Imperial delegation has expressed particular interest in establishing its first administrative center within the territory of a cooperative government. Such an arrangement would undoubtedly bring significant benefits, but it would also mark the beginning of a new era of Imperial influence over Earth. The delegation is now awaiting our response."
+empire_event.9.a.1: "We welcome the Empire's presence on Earth. (BECOME PUPPET)"
+empire_event.9.a.2: "We'll help them set up their presence up. (PLAY AS EMPIRE)"
+
+# Not in favour of Empire:
+empire_event.10.t: "An Offer from the Empire"
+empire_event.10.d: "Following the initial diplomatic exchanges, representatives of the Galactic Empire have presented a proposal to the governments of Earth. The Empire intends to establish a permanent administrative and military presence on the planet. While promising protection and access to advanced technology, the proposal makes it clear that cooperation with the Empire will come at a considerable political cost. The Imperial delegation has requested permission to establish its first administrative center on Earth, emphasizing that such an arrangement would benefit all parties involved. However, many within our government remain skeptical of the Empire's intentions. Accepting their proposal could mean surrendering much of our independence, while refusing might provoke a response from a civilization far beyond our military capabilities. The delegation is now awaiting our response."
+empire_event.10.a.1: "We must not surrender our independence. (PLAY AS REBELLION LATER)"
+empire_event.10.a.2: "Perhaps we should take a closer look. (PLAY AS EMPIRE)"

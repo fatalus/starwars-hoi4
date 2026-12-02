@@ -1,0 +1,291 @@
+add_namespace = empire_event
+
+# stuff for Empire Country
+
+EMP:0 "The Empire"
+EMP_DEF:0 "Empire"
+EMP_ADJ:0 "Imperial"
+
+# Observation about strange things
+news_event = {
+	id = empire_event.1
+	title = empire_event.1.t
+	desc = empire_event.1.d
+
+	mean_time_to_happen = {
+		days = 4
+	}
+
+	fire_only_once = yes
+
+	option = {
+		name = empire_event.1.a.1
+		news_event = {
+			id = empire_event.2
+			days = 8
+		}
+	}
+}
+
+# Star Destroyer spotted
+news_event = {
+	id = empire_event.2
+	title = empire_event.2.t
+	desc = empire_event.2.d
+	picture = GFX_3d_view_placeholder
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = empire_event.2.a.1
+		news_event = {
+			id = empire_event.3
+			days = 10
+		}
+	}
+}
+
+news_event = {
+	id = empire_event.3
+	title = empire_event.3.t
+	desc = empire_event.3.d
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = empire_event.3.a.1
+		news_event = {
+			id = empire_event.4
+			days = 12
+		}
+	}
+}
+
+news_event = {
+	id = empire_event.4
+	title = empire_event.4.t
+	desc = empire_event.4.d
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = empire_event.4.a.1
+		news_event = {
+			id = empire_event.5
+			days = 8
+		}
+	}
+}
+
+news_event = {
+	id = empire_event.5
+	title = empire_event.5.t
+	desc = empire_event.5.d
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = empire_event.5.a.1
+		news_event = {
+			id = empire_event.6
+			days = 9
+		}
+	}
+}
+
+news_event = {
+	id = empire_event.6
+	title = empire_event.6.t
+	desc = empire_event.6.d
+	picture = GFX_report_event_lithuanian_ultimatum
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = empire_event.6.a.1
+		country_event = {
+			id = empire_event.7
+			days = 9
+		}
+	}
+}
+
+country_event = {
+	id = empire_event.7
+	title = empire_event.7.t
+	desc = empire_event.7.d
+	picture = GFX_report_event_generic_read_write
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = empire_event.7.a.1
+		set_country_flag = EARTH_COOPERATION
+		country_event = {
+			id = empire_event.8
+			random_days = 13
+		}
+	}
+
+	option = {
+		name = empire_event.7.a.2
+		set_country_flag = EARTH_DIPLOMACY
+		country_event = {
+			id = empire_event.8
+			random_days = 13
+		}
+	}
+
+	option = {
+		name = empire_event.7.a.3
+		set_country_flag = EARTH_RESISTANCE
+		country_event = {
+			id = empire_event.8
+			random_days = 13
+		}
+	}
+}
+
+# Important: no flag locks a player out of playing as empire once it lands on earth
+country_event = {
+	id = empire_event.8
+	title = empire_event.8.t
+	desc = empire_event.8.d
+	picture = GFX_report_event_generic_read_write
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	# Path to becoming the empires puppet once Empire lands on Earth
+	option = {
+		name = empire_event.8.a.1
+		trigger = {
+			has_country_flag = EARTH_COOPERATION
+		}
+		set_country_flag = EARTH_IMPERIAL_ALIGNMENT
+		country_event = {
+			id = empire_event.9
+			days = 5
+		}
+	}
+
+	# Neutral (Always shown, no matter what player chooses before)
+	# should unlock further diplomatic choices of not playing as empire later
+	option = {
+		name = empire_event.8.a.2
+		set_country_flag = EARTH_DIPLOMATIC_STANDOFF
+		country_event = {
+			id = empire_event.10
+			days = 5
+		}
+
+	}
+
+	# Start of Rebellion path
+	option = {
+        name = empire_event.8.a.3
+        trigger = {
+			has_country_flag = EARTH_RESISTANCE
+		}
+		set_country_flag = EARTH_INDEPENDENCE
+		country_event = {
+			id = empire_event.10
+			days = 5
+		}
+    }
+
+}
+
+# Question to play as Empire if empire favourable
+country_event = {
+	id = empire_event.9
+	title = empire_event.9.t
+	desc = empire_event.9.d
+
+	trigger = {
+		is_ai = no
+		has_country_flag = EARTH_IMPERIAL_ALIGNMENT
+		has_country_flag = EARTH_COOPERATION
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	# become puppet
+	option = {
+		name = empire_event.9.a.1
+	}
+
+	# Play as empire
+	option = {
+		name = empire_event.9.a.2
+	}
+}
+
+# Question to play as Empire as any other choice
+country_event = {
+	id = empire_event.10
+	title = empire_event.10.t
+	desc = empire_event.10.d
+
+	trigger = {
+		is_ai = no
+		NOT = {
+			has_country_flag = EARTH_IMPERIAL_ALIGNMENT
+		}
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	# Refuse to become puppet (will result in country becoming the rebels later on)
+	option = {
+		name = empire_event.10.a.1
+	}
+
+	option = {
+		name = empire_event.10.a.2
+	}
+}
+
+
+# country_event = {
+# 	id = mod_event.1
+# 	title = mod_event.1.t
+# 	desc = mod_event.1.d
+# 	picture = GFX_report_event_generic_read_write
+
+# 	trigger = {
+# 		is_ai = no
+# 	}
+
+# 	mean_time_to_happen = {
+# 		days = 1
+# 	}
+
+# 	fire_only_once = yes
+	
+# 	option = {
+# 		name = mod_event.1.a
+# 		if = {
+# 			limit = { 
+# 				has_war = yes
+# 			}
+# 			every_other_country = {
+# 				limit = {
+# 					has_war_with = ROOT
+# 				}
+# 				add_ideas = empire_rejected_idea
+# 			}
+# 		}
+# 		else = {
+# 			add_ideas = empire_rejected_idea
+# 		}
+# 	}
+# }
