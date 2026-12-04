@@ -1,11 +1,5 @@
 add_namespace = empire_event
 
-# stuff for Empire Country
-
-EMP:0 "The Empire"
-EMP_DEF:0 "Empire"
-EMP_ADJ:0 "Imperial"
-
 # Observation about strange things
 news_event = {
 	id = empire_event.1
@@ -129,7 +123,7 @@ country_event = {
 		set_country_flag = EARTH_COOPERATION
 		country_event = {
 			id = empire_event.8
-			random_days = 13
+			random_days = 10
 		}
 	}
 
@@ -138,7 +132,7 @@ country_event = {
 		set_country_flag = EARTH_DIPLOMACY
 		country_event = {
 			id = empire_event.8
-			random_days = 13
+			random_days = 10
 		}
 	}
 
@@ -147,7 +141,7 @@ country_event = {
 		set_country_flag = EARTH_RESISTANCE
 		country_event = {
 			id = empire_event.8
-			random_days = 13
+			random_days = 10
 		}
 	}
 }
@@ -220,11 +214,37 @@ country_event = {
 	# become puppet
 	option = {
 		name = empire_event.9.a.1
+		
+		EMP = {
+			transfer_state = 44
+			# transfer_state = 934
+			# transfer_state = 805
+
+			set_capital = {
+				state = 44
+			}
+		}
 	}
 
 	# Play as empire
 	option = {
 		name = empire_event.9.a.2
+
+		trigger = {
+			is_ai = no
+		}
+
+		EMP = {
+			transfer_state = 44
+			# transfer_state = 934
+			# transfer_state = 805
+
+			set_capital = {
+				state = 44
+			}
+
+			change_tag_from = ROOT
+		}
 	}
 }
 
@@ -247,10 +267,37 @@ country_event = {
 	# Refuse to become puppet (will result in country becoming the rebels later on)
 	option = {
 		name = empire_event.10.a.1
+
+		EMP = {
+			transfer_state = 44
+			# transfer_state = 934
+			# transfer_state = 805
+
+			set_capital = {
+				state = 44
+			}
+		}
 	}
 
 	option = {
 		name = empire_event.10.a.2
+
+		trigger = {
+			is_ai = no
+		}
+
+
+		EMP = {
+			transfer_state = 44
+			# transfer_state = 934
+			# transfer_state = 805
+
+			set_capital = {
+				state = 44
+			}
+
+			change_tag_from = ROOT
+		}
 	}
 }
 

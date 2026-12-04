@@ -1,0 +1,17 @@
+EMP = {
+    male = {
+        names = {
+            "Wilhelm" "Ansel" "Armand" "Cassian" "Darian" "Edgar" "Elias" "Felix" "Galen" "Gideon" "Hadrian" "Harlan" "Jorren" "Krennic" "Lars" "Lucius" "Magnus" "Marek" "Orson" "Perrin" "Rufus" "Severin" "Silas" "Tiberius" "Tobias" "Viktor" "Wilhuff" "Xander" "Alaric" "Corvin" "Ezekiel" "Gregor" "Malcolm" "Octavian" "Roland" "Thrawn" "Piett" "Firmus" "Bren" "Soren"
+        }
+    }
+
+    female = {
+        names = {
+            "Arianna" "Aurora" "Celia" "Delara" "Elara" "Elena" "Helena" "Isolde" "Kallista" "Livia" "Mara" "Mina" "Miranda" "Natalia" "Octavia" "Rhea" "Sabine" "Seraphina" "Talia" "Valeria" "Vesper" "Ysanne" "Alyssa" "Cassandra" "Evelyn" "Juno" "Lyra" "Selene" "Vera" "Amara"
+        }
+    }
+
+    surnames = {
+        "Antilles" "Aranda" "Bast" "Brashin" "Caldwell" "Cass" "Cavill" "Corvin" "Daala" "Demerzel" "Dorn" "Drey" "Farrow" "Galen" "Harkov" "Harrsk" "Isard" "Jerjerrod" "Kaine" "Kallus" "Krennic" "Lennox" "Motti" "Nash" "Needa" "Orlok" "Pestage" "Pryce" "Rax" "Rendili" "Sarn" "Screed" "Shann" "Sloane" "Tagge" "Tarkin" "Teshik" "Thrawn" "Tigellinus" "Tyr" "Vader" "Vanto" "Veers" "Zsinj" "Tann" "Voss" "Korda" "Valorum" "Renn" "Denvik"
+    }
+}

@@ -10,20 +10,28 @@ set_politics = {
 set_popularities = {
 	fascism = 83
 	neutrality = 13
-	democratic = 2
+	democratic = 3
 	communism = 1
 }
 
 set_convoys = 35
 
 set_technology = {
-	basic_light_tank = 1
 	infantry_weapons = 1
-	tech_trucks = 1
-	tech_support = 1
 	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_mountaineers = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	gw_artillery = 1
+	basic_train = 1
+	fuel_silos = 1
+	fuel_refining = 1
 }
 
+
+set_fuel_ratio = 0.6
 set_research_slots = 5
 set_stability = 52
 set_war_support = 68
