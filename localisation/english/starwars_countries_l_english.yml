@@ -1,9 +1,7 @@
 ﻿l_english:
-EMP: "The Empire"
-EMP_DEF: "Empire"
-EMP_ADJ: "Imperial"
-EMP_facism: "The Empire"
-EMP_facism_DEF: "Empire"
-EMP_facism_ADJ: "Imperial"
-
-# TODO: perhaps add other names depending on if I add it or not
+ IMP:0 "The Empire"
+ IMP_DEF:0 "Empire"
+ IMP_ADJ:0 "Imperial"
+ IMP_facism:0 "The Empire"
+ IMP_facism_DEF:0 "Empire"
+ IMP_facism_ADJ:0 "Imperial"

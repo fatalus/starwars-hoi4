@@ -1,0 +1,29 @@
+characters = {
+	IMP_darth_vader = {
+		name = IMP_darth_vader
+		portraits = {
+			civilian = {
+				large = GFX_portrait_IMP_vader
+				small = GFX_portrait_IMP_darth_vader_small
+			}
+			army = {
+				large = GFX_portrait_IMP_darth_vader_army
+				small = GFX_portrait_IMP_darth_vader_army_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "1965.1.1.1"
+			traits = { AFG_authoritarian_modifier GER_der_fuhrer }
+			id = -1
+		}
+		field_marshal = {
+			traits = { ambusher bold guerilla_fighter adaptable }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+}

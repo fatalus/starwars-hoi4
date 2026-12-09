@@ -1,6 +1,6 @@
 spriteTypes = {
 	spriteType = {
-		name = "GFX_portrait_EMP_vader"
+		name = "GFX_portrait_IMP_vader"
 		textureFile = "gfx/leaders/EMP/portrait_EMP_vader.dds"
 	}
 }

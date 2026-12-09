@@ -1,0 +1,23 @@
+capital = 934
+oob = "IMP_1936"
+recruit_character = IMP_darth_vader
+set_politics = {
+	ruling_party = fascism
+	last_election = "1935.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 3
+	communism = 1
+	fascism = 83
+	neutrality = 13
+}
+set_convoys = 35
+set_fuel_ratio = 0.6
+set_research_slots = 5
+set_stability = 0.2
+set_war_support = 0.4
+set_oob = "IMP_1936"
+set_naval_oob = "GER_1936_naval"
+add_manpower = 1

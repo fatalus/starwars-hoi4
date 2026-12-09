@@ -1,0 +1,14 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_portrait_IMP_darth_vader_army"
+		texturefile = "gfx/leaders/IMP/portrait_IMP_darth_vader_army.dds"
+	}
+	SpriteType = {
+		name = "GFX_portrait_IMP_darth_vader_small"
+		texturefile = "gfx/leaders/IMP/portrait_IMP_darth_vader_small.dds"
+	}
+	SpriteType = {
+		name = "GFX_portrait_IMP_darth_vader_army_small"
+		texturefile = "gfx/leaders/IMP/portrait_IMP_darth_vader_army_small.dds"
+	}
+}

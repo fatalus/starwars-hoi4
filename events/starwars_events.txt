@@ -215,13 +215,13 @@ country_event = {
 	option = {
 		name = empire_event.9.a.1
 		
-		EMP = {
-			transfer_state = 44
-			# transfer_state = 934
+		IMP = {
+			# transfer_state = 44
+			transfer_state = 934
 			# transfer_state = 805
 
 			set_capital = {
-				state = 44
+				state = 934
 			}
 		}
 	}
@@ -234,13 +234,13 @@ country_event = {
 			is_ai = no
 		}
 
-		EMP = {
-			transfer_state = 44
-			# transfer_state = 934
+		IMP = {
+			# transfer_state = 44
+			transfer_state = 934
 			# transfer_state = 805
 
 			set_capital = {
-				state = 44
+				state = 934
 			}
 
 			change_tag_from = ROOT
@@ -268,13 +268,13 @@ country_event = {
 	option = {
 		name = empire_event.10.a.1
 
-		EMP = {
-			transfer_state = 44
-			# transfer_state = 934
+		IMP = {
+			# transfer_state = 44
+			transfer_state = 934
 			# transfer_state = 805
 
 			set_capital = {
-				state = 44
+				state = 934
 			}
 		}
 	}
@@ -287,13 +287,13 @@ country_event = {
 		}
 
 
-		EMP = {
-			transfer_state = 44
-			# transfer_state = 934
+		IMP = {
+			# transfer_state = 44
+			transfer_state = 934
 			# transfer_state = 805
 
 			set_capital = {
-				state = 44
+				state = 934
 			}
 
 			change_tag_from = ROOT

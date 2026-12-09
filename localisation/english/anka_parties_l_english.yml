@@ -1,0 +1,13 @@
+﻿l_english:
+ IMP_fascism_party:0 "IP"
+ IMP_fascism_party_long:0 "Imperial Party"
+ IMP_fascism_party_desc:0 "Galactic Empire"
+ IMP_neutrality_party:0 "NRF"
+ IMP_neutrality_party_long:0 "National Restoration Front"
+ IMP_neutrality_party_desc:0 "Neutrality"
+ IMP_communism_party:0 "RF"
+ IMP_communism_party_long:0 "Revolutionary Front"
+ IMP_communism_party_desc:0 "Revolutionary Front"
+ IMP_democratic_party:0 "DA"
+ IMP_democratic_party_long:0 "Democratic Alliance"
+ IMP_democratic_party_desc:0 "Democratic Alliance"

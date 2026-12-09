@@ -1,2 +1,1 @@
-EMP = "countries/Empire.txt"
-# REB = "countries/Rebellion.txt" # TODO: add Rebellion country, basically the players country will become this. If not a random country that has the the anti Empire flags will become this
+IMP = "countries/Empire.txt"
